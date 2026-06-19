@@ -1,0 +1,97 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Kanit', 'Sarabun', sans-serif;
+}
+
+body {
+    background-color: #f3effa; /* สีพื้นหลังม่วงพาสเทล */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    flex-direction: column;
+}
+
+/* กล่องสีขาวที่ครอบฟอร์มทั้งหมดไว้ */
+.container {
+    background-color: white;
+    padding: 40px;
+    border-radius: 20px; /* ปรับมุมโค้งมนสวยๆ ตามรูป */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    text-align: center; /* จัดให้ข้อความ, ช่องกรอก และปุ่ม อยู่ตรงกลางทั้งหมด */
+    width: 100%;
+    max-width: 450px;
+}
+
+/* จัดส่วนข้อความหัวข้อด้านบนให้อยู่ตรงกลางและเว้นระยะห่าง */
+.form-header {
+    margin-bottom: 25px;
+}
+
+.form-header h1 {
+    font-size: 28px;
+    font-weight: bold;
+
+    color: #333;
+    margin: 0 0 10px 0; /* จัดการระยะห่างของหัวข้อหลัก */
+}
+
+.form-header p {
+    font-size: 15px;
+    font-weight: bold;
+    color: #555;
+    margin: 0;
+}
+
+/* บล็อกจัดการช่องกรอกข้อมูล */
+.form-group {
+    margin-bottom: 30px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 15px; /* เว้นระยะก่อนถึงช่องกรอก */
+}
+
+/* ช่องกรอกข้อมูล (Input) */
+.input-radius {
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    padding: 12px 15px;
+    width: 100%;
+    outline: none;
+    font-size: 18px;
+    text-align: center; /* ให้ตัวเลขที่กรอกอยู่ตรงกลาง */
+}
+
+/* บล็อกปุ่มคำนวณ */
+.button-container {
+    text-align: center;
+}
+
+/* ปุ่มคำนวณสีเทาตามแบบ */
+.btn-submit {
+    background-color: #e1e1e1;
+    color: #000;
+    border: 1px solid #a1a1a1;
+    border-radius: 12px;
+    padding: 12px 40px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+    transition: background 0.2s;
+}
+
+.btn-submit:hover {
+    background-color: #d4d4d4;
+}
+
+.header-title {
+    font-size: 30px;
+    padding: 40px;
+}
